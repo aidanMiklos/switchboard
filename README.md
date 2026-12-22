@@ -17,7 +17,7 @@ One Python file, standard library only, no database, and a page that looks like 
 
 ## Install
 
-Needs Linux with systemd (user session) and Python 3.9+.
+Needs Linux with systemd (user session) and Python 3.11+ (CI tests 3.11 and 3.14).
 
     git clone https://github.com/aidanMiklos/switchboard ~/Projects/switchboard
     ln -s ~/Projects/switchboard/switchboard.py ~/.local/bin/switchboard
