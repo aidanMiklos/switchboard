@@ -1,0 +1,5 @@
+# your own registry stays local
+projects.json
+projects.json.tmp
+__pycache__/
+*.pyc

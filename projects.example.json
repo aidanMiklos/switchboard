@@ -1,0 +1,14 @@
+{
+  "local": [
+    {"id": "blog", "name": "Blog (dev server)", "dir": "~/Projects/blog", "cmd": ["/usr/bin/npm", "run", "dev"], "port": 3000, "note": "Live-reloading preview"},
+    {"id": "chat-bot", "name": "Chat bot", "dir": "~/Projects/chat-bot", "cmd": ["/usr/bin/python3", "bot.py"], "env": {"PORT": "3001"}, "port": 3001, "note": "Discord bot + webhook"},
+    {"id": "notes-api", "name": "Notes API", "dir": "~/Projects/notes-api", "cmd": ["/usr/bin/node", "server.js"], "port": 3002, "note": "Express + SQLite"},
+    {"id": "photos", "name": "Photo gallery", "dir": "~/Projects/photos", "static": true, "port": 8101},
+    {"id": "start-page", "name": "Start page", "unit": "start-page.service", "dir": "~/Projects/start-page", "port": 7070, "note": "An existing unit, only shown here"}
+  ],
+  "remote": [
+    {"id": "example-site", "name": "example.com", "url": "https://example.com/", "host": "VPS · nginx"},
+    {"id": "docs", "name": "Project docs", "url": "https://octocat.github.io/docs/", "repo": "octocat/docs", "host": "GitHub Pages"}
+  ],
+  "page": {"title": "Ada's SwItChBoArD", "links": [{"label": "HOME", "sub": "start page", "url": "http://localhost:7070/"}], "webring": {"name": "Ada's Server Webring", "prev": "http://localhost:7070/", "next": "https://example.com/"}}
+}
